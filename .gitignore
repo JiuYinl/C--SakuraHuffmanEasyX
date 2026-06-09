@@ -1,0 +1,14 @@
+.vs/
+build/
+*.user
+*.suo
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.ipch
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+*.tlog
